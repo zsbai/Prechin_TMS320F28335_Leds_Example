@@ -1,0 +1,51 @@
+# Code Composer Studio / Eclipse generated build output
+Debug/
+Release/
+CPU1_RAM/
+CPU1_FLASH/
+CPU2_RAM/
+CPU2_FLASH/
+
+# TI C2000 build artifacts
+*.obj
+*.d
+*.out
+*.map
+*.hex
+*.bin
+*.elf
+*.cof
+*.lst
+*.opt
+*_linkInfo.xml
+linkInfo.xml
+
+# Auto-generated make fragments and dependency metadata
+sources.mk
+objects.mk
+subdir_rules.mk
+subdir_vars.mk
+*.d_raw
+
+# Clang/clangd cache and generated compile database
+.clangd
+.cache/
+.clangd/
+compile_commands.json
+
+# CCS/Eclipse workspace-local metadata
+.metadata/
+.launches/
+RemoteSystemsTempFiles/
+
+# Local Codex/agent state
+.agents/
+.codex/
+
+# OS/editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
